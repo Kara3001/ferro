@@ -1,6 +1,6 @@
 /* Ferro Service Worker: komplette App liegt im Cache und läuft ohne Netz. */
-const VERSION = 'ferro-ae1d47952e97';
-const FILES = ["./assets/index-CDSEejb2.js","./assets/index-Dck0pI7w.css","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./index.html","./manifest.webmanifest","./theme.js"];
+const VERSION = 'ferro-06f1ec535d9c';
+const FILES = ["./assets/index-BDS3mvLv.js","./assets/index-Dck0pI7w.css","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./index.html","./manifest.webmanifest","./theme.js"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))));
 });
