@@ -9,7 +9,7 @@ Alle Bestandteile sind kostenlos und unter offenen Lizenzen nutzbar.
 | Dexie | Apache-2.0 | Lokale Datenbank (IndexedDB) |
 | Zustand | MIT | Zustandsverwaltung |
 | react-native-body-highlighter 3.2.0 | MIT, (c) 2022 ELABBASSI Hicham | Pfade der Muskelkarte, siehe `LICENSE-body-highlighter.txt` |
-| Firebase JavaScript SDK | Apache-2.0 | Konten und Social (nur wenn aktiviert) |
+| Firebase JavaScript SDK | Apache-2.0 | Konten und Social (nur mit Konto) |
 | zxing-wasm / zxing-cpp | MIT / Apache-2.0 | Barcode und QR-Code lesen |
 | uqr | MIT | QR-Code erzeugen |
 | pdf.js (pdfjs-dist) | Apache-2.0 | PDF-Text lesen |
