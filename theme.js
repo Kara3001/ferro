@@ -1,1 +1,1 @@
-try{var t=localStorage.getItem('ferro.theme')||'auto';document.documentElement.dataset.theme=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}catch(e){}
+try{var t=localStorage.getItem('ferro.theme')||'dark';document.documentElement.dataset.theme=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';if(localStorage.getItem('ferro.amoled'))document.documentElement.dataset.amoled='1'}catch(e){}
